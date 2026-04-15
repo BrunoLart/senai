@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <title>Aula 05 - Cabeçalhos, Alinhamento, Cores, Espaçamentos</title>
+  </head>
+  <body>
+
+    <div class="container mt-4">
+
+      <!-- cabecalhos -->
+      <h2>Cabeçalhos com tags HTML</h2>
+      <hr>
+      <h1>h1. Bootstrap heading</h1>
+      <h2>h2. Bootstrap heading</h2>
+      <h3>h3. Bootstrap heading</h3>
+      <h4>h4. Bootstrap heading</h4>
+      <h5>h5. Bootstrap heading</h5>
+      <h6>h6. Bootstrap heading</h6>
+
+      <h2 class="mt-4">Cabeçalhos com classes Bootstrap</h2>
+      <hr>
+      <p class="h1">h1 com classe</p>
+      <p class="h2">h2 com classe</p>
+      <p class="h3">h3 com classe</p>
+      <p class="h4">h4 com classe</p>
+      <p class="h5">h5 com classe</p>
+      <p class="h6">h6 com classe</p>
+
+      <h2 class="mt-4">Tag small com text-muted</h2>
+      <hr>
+      <h3>
+        Mais um teste de título h3 com tag small
+        <small class="text-muted">testando com classe de texto secundário</small>
+      </h3>
+
+      <!-- efeitos de texto -->
+      <h2 class="mt-4">Efeitos e estilos de texto</h2>
+      <hr>
+      <div class="container mt-5">
+        <p>Você pode usar a tag <mark>mark</mark> para <mark>destacar</mark> texto.</p>
+        <p><del>Esta linha de texto deve ser tratada como texto deletado.</del></p>
+        <p><s>Esta linha de texto deve ser tratada como não mais precisa.</s></p>
+        <p><ins>Esta linha de texto deve ser tratada como uma adição ao documento.</ins></p>
+        <p><u>Esta linha de texto será renderizada como sublinhada.</u></p>
+        <p><small>Esta linha de texto deve ser tratada como nota de rodapé.</small></p>
+        <p><strong>Esta linha renderizada como texto em negrito.</strong></p>
+        <p><em>Esta linha renderizada como texto em itálico.</em></p>
+      </div>
+
+      <!-- alinhamento -->
+      <h2 class="mt-4">Alinhamento de texto</h2>
+      <hr>
+      <p class="text-left">Texto alinhado à esquerda (padrão).</p>
+      <p class="text-center">Texto centralizado.</p>
+      <p class="text-right">Texto alinhado à direita.</p>
+      <p class="text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</p>
+
+      <h5 class="mt-3">Blockquote centralizado</h5>
+      <blockquote class="blockquote text-center">
+        <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepturi, commodi.</p>
+        <footer class="blockquote-footer">
+          Lorem ipsum <cite title="Amet Title">dolor sit amet.</cite>
+        </footer>
+      </blockquote>
+
+      <!-- mudando a cor -->
+      <h2 class="mt-4">Mudando a cor (classes de estado)</h2>
+      <hr>
+      <h5 class="text-primary">texto azul (text-primary)</h5>
+      <h5 class="text-success">texto verde (text-success)</h5>
+      <h5 class="text-info">texto verde água (text-info)</h5>
+      <h5 class="text-danger">texto vermelho (text-danger)</h5>
+      <h5 class="text-dark">texto cor escura (text-dark)</h5>
+      <h5 class="text-white bg-dark">texto branco e fundo escuro (text-white bg-dark)</h5>
+      <h5 class="bg-info">neste caso o fundo é azul claro (bg-info)</h5>
+      <h5 class="bg-success text-danger">neste caso o fundo é verde e cor vermelha do texto</h5>
+      <h5 class="text-warning">texto amarelo (text-warning)</h5>
+      <h5 class="text-muted">texto cinza silencioso (text-muted)</h5>
+
+      <!-- espacamentos -->
+      <h2 class="mt-5">Espaçamentos (margin e padding)</h2>
+      <hr>
+      <p>As classes seguem o padrão: <strong>{propriedade}{lado}-{tamanho}</strong></p>
+      <ul>
+        <li><strong>m</strong> = margin | <strong>p</strong> = padding</li>
+        <li><strong>t</strong>=top, <strong>b</strong>=bottom, <strong>l</strong>=left, <strong>r</strong>=right, <strong>x</strong>=esquerda+direita, <strong>y</strong>=cima+baixo</li>
+        <li><strong>0</strong>=sem espaço, <strong>1</strong>=0.25rem, <strong>2</strong>=0.5rem, <strong>3</strong>=1rem, <strong>4</strong>=1.5rem, <strong>5</strong>=3rem, <strong>auto</strong>=automático</li>
+      </ul>
+
+      <h5>Exemplos de margin</h5>
+      <p class="bg-warning mx-2">mx-2 — margem horizontal 0.5</p>
+      <p class="bg-info text-white mt-4">mt-4 — margem top 1.5</p>
+      <p class="bg-success text-white mb-0">mb-0 — sem margem inferior</p>
+
+      <h5 class="mt-4">Exemplos de padding</h5>
+      <h1 class="bg-success pt-5">pt-5 — padding top grande</h1>
+      <h1 class="bg-success pt-5 w-25">w-25 — largura 25% da tela</h1>
+      <h1 class="bg-success pt-5 h-25">h-25 — altura 25%</h1>
+
+      <!-- posicionamento -->
+      <h2 class="mt-4">Exemplos de posicionamento</h2>
+      <hr>
+      <p>Classe <code>text-left</code>, <code>text-center</code>, <code>text-right</code> para alinhar.</p>
+      <p>Para fixar na tela: <code>fixed-top</code>, <code>fixed-bottom</code>, <code>sticky-top</code></p>
+      <pre><code>&lt;nav class="navbar sticky-top navbar-dark bg-dark"&gt; ... &lt;/nav&gt;</code></pre>
+
+    </div><!-- /container -->
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+  </body>
+</html>

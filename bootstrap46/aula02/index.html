@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <!-- font awesome para icones -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+    <title>Aula 02 - Botões, Badges, Alertas, Navbar e mais</title>
+  </head>
+  <body>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <a class="navbar-brand" href="#">Meu Site</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+              data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Dropdown
+            </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" href="#">Ação</a>
+              <a class="dropdown-item" href="#">Outra ação</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="#">Outra coisa aqui</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Desativado</a>
+          </li>
+        </ul>
+        <form class="form-inline my-2 my-lg-0">
+          <input class="form-control mr-sm-2" type="search" placeholder="Pesquisar" aria-label="Search">
+          <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Buscar</button>
+        </form>
+      </div>
+    </nav>
+
+    <div class="container mt-4">
+
+      <!-- botoes -->
+      <h2>Botões</h2>
+      <hr>
+
+      <h5>Botões padrão (cores)</h5>
+      <button class="btn btn-primary">Primary</button>
+      <button class="btn btn-secondary">Secondary</button>
+      <button class="btn btn-success">Success</button>
+      <button class="btn btn-danger">Danger</button>
+      <button class="btn btn-warning">Warning</button>
+      <button class="btn btn-info">Info</button>
+      <button class="btn btn-light">Light</button>
+      <button class="btn btn-dark">Dark</button>
+      <button class="btn btn-link">Link</button>
+
+      <h5 class="mt-3">Botões Outline</h5>
+      <button class="btn btn-outline-primary">Primary</button>
+      <button class="btn btn-outline-secondary">Secondary</button>
+      <button class="btn btn-outline-success">Success</button>
+      <button class="btn btn-outline-danger">Danger</button>
+      <button class="btn btn-outline-warning">Warning</button>
+      <button class="btn btn-outline-info">Info</button>
+      <button class="btn btn-outline-dark">Dark</button>
+
+      <h5 class="mt-3">Tamanhos de botão</h5>
+      <button class="btn btn-primary btn-lg">Grande (btn-lg)</button>
+      <button class="btn btn-primary">Normal</button>
+      <button class="btn btn-primary btn-sm">Pequeno (btn-sm)</button>
+
+      <h5 class="mt-3">Botão Bloco (btn-block)</h5>
+      <button class="btn btn-primary btn-block">Botão que ocupa toda a largura</button>
+
+      <h5 class="mt-3">Link com estilo de botão</h5>
+      <a class="btn btn-primary" href="#">Nosso Link</a>
+
+      <h5 class="mt-3">Botão com ícone (Font Awesome)</h5>
+      <button class="btn btn-primary">
+        <i class="fa fa-user"></i> Perfil
+      </button>
+      <button class="btn btn-success">
+        <i class="fa fa-check"></i> Confirmar
+      </button>
+      <button class="btn btn-danger">
+        <i class="fa fa-trash"></i> Excluir
+      </button>
+
+      <!-- grupo de botoes -->
+      <h2 class="mt-4">Grupo de Botões</h2>
+      <hr>
+
+      <h5>Horizontal (btn-group)</h5>
+      <div class="btn-group">
+        <button class="btn btn-primary">Um</button>
+        <button class="btn btn-primary">Dois</button>
+        <button class="btn btn-primary">Três</button>
+      </div>
+
+      <h5 class="mt-3">Vertical (btn-group-vertical)</h5>
+      <div class="btn-group-vertical">
+        <button class="btn btn-secondary">Um</button>
+        <button class="btn btn-secondary">Dois</button>
+        <button class="btn btn-secondary">Três</button>
+      </div>
+
+      <!-- dropdown -->
+      <h2 class="mt-4">Dropdown (menu suspenso)</h2>
+      <hr>
+      <div class="dropdown">
+        <button class="btn btn-primary" data-toggle="dropdown">
+          Menu desdobrável
+        </button>
+        <div class="dropdown-menu">
+          <a href="#" class="dropdown-item">Item Um</a>
+          <a href="#" class="dropdown-item">Item Dois</a>
+          <a href="#" class="dropdown-item">Item Três</a>
+        </div>
+      </div>
+
+      <!-- badges -->
+      <h2 class="mt-4">Badges</h2>
+      <hr>
+
+      <h5>Badge em botão</h5>
+      <button type="button" class="btn btn-primary">
+        Perfil <span class="badge badge-light">9</span>
+        <span class="sr-only">mensagens não lidas</span>
+      </button>
+
+      <h5 class="mt-3">Badges coloridos</h5>
+      <span class="badge badge-primary">Primary</span>
+      <span class="badge badge-secondary">Secondary</span>
+      <span class="badge badge-success">Success</span>
+      <span class="badge badge-danger">Danger</span>
+      <span class="badge badge-warning">Warning</span>
+      <span class="badge badge-info">Info</span>
+      <span class="badge badge-light">Light</span>
+      <span class="badge badge-dark">Dark</span>
+
+      <h5 class="mt-3">Badges Pill (oval)</h5>
+      <span class="badge badge-pill badge-primary">Primary</span>
+      <span class="badge badge-pill badge-secondary">Secondary</span>
+      <span class="badge badge-pill badge-success">Success</span>
+      <span class="badge badge-pill badge-danger">Danger</span>
+      <span class="badge badge-pill badge-warning">Warning</span>
+      <span class="badge badge-pill badge-info">Info</span>
+
+      <!-- list group -->
+      <h2 class="mt-4">Lista Group</h2>
+      <hr>
+
+      <h5>Lista vertical</h5>
+      <ul class="list-group" style="max-width: 300px;">
+        <li class="list-group-item">Cras justo odio</li>
+        <li class="list-group-item">Dapibus ac facilisis in</li>
+        <li class="list-group-item">Morbi leo risus</li>
+        <li class="list-group-item">Porta ac consectetur ac</li>
+      </ul>
+
+      <h5 class="mt-3">Lista pequena (list-group-sm)</h5>
+      <ul class="list-group list-group-sm" style="max-width: 300px;">
+        <li class="list-group-item">Cras justo odio</li>
+        <li class="list-group-item">Dapibus ac facilisis in</li>
+        <li class="list-group-item">Morbi leo risus</li>
+      </ul>
+
+      <!-- alertas -->
+      <h2 class="mt-4">Alertas</h2>
+      <hr>
+
+      <div class="alert alert-primary" role="alert">Alerta Primary</div>
+      <div class="alert alert-secondary" role="alert">Alerta Secondary</div>
+      <div class="alert alert-success" role="alert">Alerta Success</div>
+      <div class="alert alert-danger" role="alert">Alerta Danger</div>
+      <div class="alert alert-warning" role="alert">Alerta Warning</div>
+      <div class="alert alert-info" role="alert">Alerta Info</div>
+      <div class="alert alert-light" role="alert">Alerta Light</div>
+      <div class="alert alert-dark" role="alert">Alerta Dark</div>
+
+      <h5>Alerta com link</h5>
+      <div class="alert alert-primary" role="alert">
+        Alerta primary com <a href="#" class="alert-link">link de exemplo</a>. Clique se quiser.
+      </div>
+
+      <h5>Alerta descartável (com botão fechar)</h5>
+      <div class="alert alert-warning alert-dismissible fade show" role="alert">
+        <strong>Holy guacamole!</strong> Você deve checar alguns campos abaixo.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <!-- barras de progresso -->
+      <h2 class="mt-4">Barras de Progresso</h2>
+      <hr>
+
+      <p>25% padrão:</p>
+      <div class="progress mb-2">
+        <div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">25%</div>
+      </div>
+
+      <p>Coloridas:</p>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-success" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-info" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-warning" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+      <div class="progress mb-2">
+        <div class="progress-bar bg-danger" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+
+      <p>Animada com listras:</p>
+      <div class="progress mb-4">
+        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%"></div>
+      </div>
+
+    </div><!-- /container -->
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+  </body>
+</html>

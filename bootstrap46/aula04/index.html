@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <title>Aula 04 - Containers, Grid, Cores, Tabelas, Cards, Jumbotron</title>
+  </head>
+  <body>
+
+    <!-- containers -->
+    <div class="container">
+      <h2 class="mt-4">Containers</h2>
+      <hr>
+      <div class="bg-primary text-white p-3 mb-2">.container — largura máxima centralizada</div>
+    </div>
+
+    <div class="container-fluid bg-secondary text-white p-3 mb-2">
+      .container-fluid — largura total da tela
+    </div>
+
+    <!-- sistema de grid -->
+    <div class="container mt-4">
+      <h2>Sistema de Grid (12 colunas)</h2>
+      <hr>
+
+      <h5>Duas colunas iguais</h5>
+      <div class="row mb-3">
+        <div class="col-md-6 bg-info text-white p-3">col-md-6</div>
+        <div class="col-md-6 bg-primary text-white p-3">col-md-6</div>
+      </div>
+
+      <h5>Três colunas iguais</h5>
+      <div class="row mb-3">
+        <div class="col-md-4 bg-success text-white p-3">col-md-4</div>
+        <div class="col-md-4 bg-warning text-dark p-3">col-md-4</div>
+        <div class="col-md-4 bg-danger text-white p-3">col-md-4</div>
+      </div>
+
+      <h5>Colunas assimétricas (8 + 4)</h5>
+      <div class="row mb-3">
+        <div class="col-md-8 bg-dark text-white p-3">col-md-8 — conteúdo principal</div>
+        <div class="col-md-4 bg-secondary text-white p-3">col-md-4 — sidebar</div>
+      </div>
+
+      <h5>Quatro colunas (col-sm-6 col-md-3)</h5>
+      <div class="row mb-3">
+        <div class="col-sm-6 col-md-3 bg-info text-white p-2 border">col-sm-6 col-md-3</div>
+        <div class="col-sm-6 col-md-3 bg-primary text-white p-2 border">col-sm-6 col-md-3</div>
+        <div class="col-sm-6 col-md-3 bg-success text-white p-2 border">col-sm-6 col-md-3</div>
+        <div class="col-sm-6 col-md-3 bg-danger text-white p-2 border">col-sm-6 col-md-3</div>
+      </div>
+
+      <!-- cores -->
+      <h2 class="mt-4">Cores de texto</h2>
+      <hr>
+      <h4 class="text-primary">text-primary (azul)</h4>
+      <h4 class="text-success">text-success (verde)</h4>
+      <h4 class="text-danger">text-danger (vermelho)</h4>
+      <h4 class="text-warning">text-warning (amarelo)</h4>
+      <h4 class="text-info">text-info (azul claro)</h4>
+      <h4 class="text-dark">text-dark (escuro)</h4>
+      <h4 class="text-muted">text-muted (cinza)</h4>
+
+      <h2 class="mt-4">Cores de fundo</h2>
+      <hr>
+      <div class="bg-primary text-white p-2 mb-1">bg-primary</div>
+      <div class="bg-success text-white p-2 mb-1">bg-success</div>
+      <div class="bg-danger text-white p-2 mb-1">bg-danger</div>
+      <div class="bg-warning text-dark p-2 mb-1">bg-warning</div>
+      <div class="bg-info text-white p-2 mb-1">bg-info</div>
+      <div class="bg-dark text-white p-2 mb-1">bg-dark</div>
+      <div class="bg-light text-dark p-2 mb-1 border">bg-light</div>
+
+      <!-- tabelas -->
+      <h2 class="mt-4">Tabelas</h2>
+      <hr>
+
+      <h5>Tabela simples (.table)</h5>
+      <table class="table">
+        <thead>
+          <tr><th>#</th><th>Nome</th><th>Curso</th><th>Semestre</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Bruno Silva</td><td>Desenvolvimento de Sistemas</td><td>3°</td></tr>
+          <tr><td>2</td><td>Maria Souza</td><td>Desenvolvimento de Sistemas</td><td>2°</td></tr>
+          <tr><td>3</td><td>Carlos Lima</td><td>Redes de Computadores</td><td>1°</td></tr>
+        </tbody>
+      </table>
+
+      <h5>Tabela com listras (.table-striped)</h5>
+      <table class="table table-striped table-hover table-bordered">
+        <thead class="thead-dark">
+          <tr><th>#</th><th>Produto</th><th>Preço</th><th>Estoque</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Notebook</td><td>R$ 3.500,00</td><td><span class="badge badge-success">Em estoque</span></td></tr>
+          <tr><td>2</td><td>Mouse</td><td>R$ 80,00</td><td><span class="badge badge-success">Em estoque</span></td></tr>
+          <tr><td>3</td><td>Teclado</td><td>R$ 150,00</td><td><span class="badge badge-danger">Esgotado</span></td></tr>
+          <tr><td>4</td><td>Monitor</td><td>R$ 1.200,00</td><td><span class="badge badge-warning">Poucos</span></td></tr>
+        </tbody>
+      </table>
+
+      <!-- jumbotron -->
+      <h2 class="mt-4">Jumbotron</h2>
+      <hr>
+      <div class="jumbotron">
+        <h1 class="display-4">Olá, Mundo!</h1>
+        <p class="lead">Este é um jumbotron — uma grande caixa para destacar conteúdo especial.</p>
+        <hr class="my-4">
+        <p>Pode ter qualquer conteúdo HTML dentro, incluindo componentes Bootstrap.</p>
+        <a class="btn btn-primary btn-lg" href="#" role="button">Saiba mais</a>
+      </div>
+
+      <!-- cards -->
+      <h2 class="mt-4">Cards</h2>
+      <hr>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="card">
+            <div class="card-header">Card simples</div>
+            <div class="card-body">
+              <h5 class="card-title">Título do card</h5>
+              <p class="card-text">Texto descritivo do card. Pode ter qualquer conteúdo aqui.</p>
+              <a href="#" class="btn btn-primary">Ver mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card text-white bg-success">
+            <div class="card-header">Card colorido</div>
+            <div class="card-body">
+              <h5 class="card-title">Card Success</h5>
+              <p class="card-text">Card com cor de fundo success (verde).</p>
+              <a href="#" class="btn btn-outline-light">Ação</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card border-danger">
+            <div class="card-header bg-danger text-white">Com rodapé</div>
+            <div class="card-body">
+              <h5 class="card-title">Card com footer</h5>
+              <p class="card-text">Exemplo de card com cabeçalho e rodapé personalizados.</p>
+            </div>
+            <div class="card-footer text-muted">Atualizado há 3 min</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /container -->
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+  </body>
+</html>
